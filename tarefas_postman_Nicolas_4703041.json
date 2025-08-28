@@ -1,0 +1,126 @@
+{
+  "info": {
+    "name": "Tarefas API - Spring Boot (Nicolas Saglio Rossini - 4703041)",
+    "_postman_id": "12345678-abcd-efgh-ijkl-987654321000",
+    "description": "Coleção de requisições para testar a API de Tarefas (CRUD). Variáveis já configuradas com o nome e RU do aluno.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Criar tarefa (POST /tarefas)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Trabalho Back-end\",\n  \"dataEntrega\": \"2025-09-30\",\n  \"responsavel\": \"Nicolas - RU 4703041\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/tarefas",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tarefas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar tarefas (GET /tarefas)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/tarefas",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tarefas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Buscar por ID (GET /tarefas/:id)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/tarefas/{{tarefaId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tarefas",
+            "{{tarefaId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Atualizar (PUT /tarefas/:id)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Trabalho Back-end (atualizado)\",\n  \"dataEntrega\": \"2025-10-05\",\n  \"responsavel\": \"Nicolas - RU 4703041\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/tarefas/{{tarefaId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tarefas",
+            "{{tarefaId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Remover (DELETE /tarefas/:id)",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "{{baseUrl}}/tarefas/{{tarefaId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tarefas",
+            "{{tarefaId}}"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8080/api"
+    },
+    {
+      "key": "tarefaId",
+      "value": "1"
+    },
+    {
+      "key": "ALUNO_NOME",
+      "value": "Nicolas"
+    },
+    {
+      "key": "ALUNO_RU",
+      "value": "4703041"
+    }
+  ]
+}
