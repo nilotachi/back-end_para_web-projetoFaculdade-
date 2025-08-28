@@ -1,0 +1,11 @@
+C:\Users\Nicolas\eclipse-workspace\tarefas\src\main\java\com\example\tarefas\api\controller\TarefaController.java
+C:\Users\Nicolas\eclipse-workspace\tarefas\src\main\java\com\example\tarefas\api\dto\TarefaRequest.java
+C:\Users\Nicolas\eclipse-workspace\tarefas\src\main\java\com\example\tarefas\api\dto\TarefaResponse.java
+C:\Users\Nicolas\eclipse-workspace\tarefas\src\main\java\com\example\tarefas\api\exception\ApiError.java
+C:\Users\Nicolas\eclipse-workspace\tarefas\src\main\java\com\example\tarefas\api\exception\GlobalExceptionHandler.java
+C:\Users\Nicolas\eclipse-workspace\tarefas\src\main\java\com\example\tarefas\api\exception\RecursoNaoEncontradoException.java
+C:\Users\Nicolas\eclipse-workspace\tarefas\src\main\java\com\example\tarefas\api\service\TarefaService.java
+C:\Users\Nicolas\eclipse-workspace\tarefas\src\main\java\com\example\tarefas\api\service\TarefaServiceImpl.java
+C:\Users\Nicolas\eclipse-workspace\tarefas\src\main\java\com\example\tarefas\domain\model\Tarefa.java
+C:\Users\Nicolas\eclipse-workspace\tarefas\src\main\java\com\example\tarefas\domain\repository\TarefaRepository.java
+C:\Users\Nicolas\eclipse-workspace\tarefas\src\main\java\com\example\tarefas\TarefasApplication.java

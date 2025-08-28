@@ -1,0 +1,11 @@
+com\example\tarefas\api\dto\TarefaResponse.class
+com\example\tarefas\domain\model\Tarefa.class
+com\example\tarefas\api\service\TarefaService.class
+com\example\tarefas\api\service\TarefaServiceImpl.class
+com\example\tarefas\TarefasApplication.class
+com\example\tarefas\api\controller\TarefaController.class
+com\example\tarefas\domain\repository\TarefaRepository.class
+com\example\tarefas\api\exception\ApiError.class
+com\example\tarefas\api\exception\RecursoNaoEncontradoException.class
+com\example\tarefas\api\dto\TarefaRequest.class
+com\example\tarefas\api\exception\GlobalExceptionHandler.class
